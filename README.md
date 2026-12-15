@@ -61,4 +61,4 @@ tests/               dependency-free tests: rules, jumps, undo, wins, forced win
 
 ## Licence
 
-© Kareem Zakaria, All Rights Reserved (see [LICENSE](LICENSE)).
+© Kareem Pascal, All Rights Reserved (see [LICENSE](LICENSE)).
