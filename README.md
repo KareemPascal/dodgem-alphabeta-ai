@@ -1,4 +1,4 @@
-# Dodgem: C++ race game with a backtracking (minimax + alpha-beta) AI
+# Dodgem AI: C++ Board Game with a Minimax + Alpha-Beta Opponent
 
 A two-player race on a 5×5 board, playable against the computer in an SFML
 window. You move the **B** pieces right; the AI moves the **A** pieces down.
